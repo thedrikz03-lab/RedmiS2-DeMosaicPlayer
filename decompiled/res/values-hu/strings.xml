@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back_button_content_description">vissza</string>
+    <string name="cancel_button">Mégse</string>
+    <string name="common_google_play_services_unknown_issue">A(z) %1$s alkalmazás problémába ütközött a Google Play-szolgáltatások használata során. Próbálkozzon újra.</string>
+    <string name="dialog_button_got_it">RENDBEN</string>
+    <string name="dialog_button_open_help_center">SÚGÓ MEGNYITÁSA</string>
+    <string name="dialog_message_incompatible_phone">Daydream-kompatibilis telefonra van szükség. További információért keresse fel a Daydream Súgót.</string>
+    <string name="dialog_message_no_cardboard">Szemüvege konfigurálásához töltse le a Cardboard alkalmazást.</string>
+    <string name="dialog_title">Konfigurálás</string>
+    <string name="dialog_title_incompatible_phone">Nem kompatibilis telefon</string>
+    <string name="dialog_title_vr_core_not_enabled">Beállítás szükséges</string>
+    <string name="dialog_title_vr_core_not_installed">Telepítés szükséges</string>
+    <string name="dialog_title_warning">Figyelmeztetés</string>
+    <string name="dialog_vr_core_not_enabled">Előfordulhat, hogy ez az alkalmazás nem működik megfelelően a Google VR-szolgáltatások engedélyezése nélkül. A folytatás előtt engedélyezze a telefon Beállítások alkalmazásában.</string>
+    <string name="dialog_vr_core_not_installed">Előfordulhat, hogy ez az alkalmazás nem működik megfelelően a Google VR-szolgáltatások nélkül. A folytatás előtt telepítse a Google VR-szolgáltatásokat a Play Áruházból.</string>
+    <string name="go_to_playstore_button">A Play Áruház megnyitása</string>
+    <string name="go_to_vr_listeners_settings_button">Beállítások megnyitása</string>
+    <string name="no_browser_text">Nem található böngésző a webhely megnyitásához</string>
+    <string name="place_your_phone_into_cardboard">Helyezze a telefont a Cardboard szemüvegbe</string>
+    <string name="place_your_viewer_into_viewer_format">Helyezze telefonját a(z) %s szemüvegbe</string>
+    <string name="s1">Kép mentése</string>
+    <string name="s2">Engedélyezi a hirdetés számára a kép tárolását a Képgalériában?</string>
+    <string name="s3">Elfogadás</string>
+    <string name="s4">Elutasítás</string>
+    <string name="s5">Naptáresemény létrehozása</string>
+    <string name="s6">Engedélyezi a hirdetés számára naptáresemény létrehozását?</string>
+    <string name="s7">Teszthirdetés</string>
+    <string name="settings_button_content_description">beállítások</string>
+    <string name="setup_button">Beállítás</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="switch_viewer_action">Váltás</string>
+    <string name="switch_viewer_prompt">Másik szemüveget használ?</string>
+</resources>

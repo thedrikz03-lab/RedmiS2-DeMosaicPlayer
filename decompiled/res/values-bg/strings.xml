@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back_button_content_description">назад</string>
+    <string name="cancel_button">Отказ</string>
+    <string name="common_google_play_services_unknown_issue">%1$s има проблеми с услугите за Google Play. Моля, опитайте отново.</string>
+    <string name="dialog_button_got_it">РАЗБРАХ</string>
+    <string name="dialog_button_open_help_center">ОТВАРЯНЕ НА ПОМОЩНИЯ ЦЕНТЪР</string>
+    <string name="dialog_message_incompatible_phone">Необходим е телефон, съвместим с Daydream. За повече информация посетете помощния център на платформата.</string>
+    <string name="dialog_message_no_cardboard">Изтеглете приложението Cardboard, за да конфигурирате очилата си.</string>
+    <string name="dialog_title">Конфигуриране</string>
+    <string name="dialog_title_incompatible_phone">Несъвместим телефон</string>
+    <string name="dialog_title_vr_core_not_enabled">Изисква се настройване</string>
+    <string name="dialog_title_vr_core_not_installed">Изисква се инсталиране</string>
+    <string name="dialog_title_warning">Предупреждение</string>
+    <string name="dialog_vr_core_not_enabled">Това приложение може да не работи правилно, ако услугите на Google за VR не са активирани. Преди да продължите, активирайте ги в настройките на телефона.</string>
+    <string name="dialog_vr_core_not_installed">Това приложение може да не работи правилно без услугите на Google за VR. Преди да продължите, инсталирайте ги от Google Play Магазин.</string>
+    <string name="go_to_playstore_button">Към Google Play Магазин</string>
+    <string name="go_to_vr_listeners_settings_button">Към настройките</string>
+    <string name="no_browser_text">Няма браузър за отваряне на уебсайта</string>
+    <string name="place_your_phone_into_cardboard">Поставете телефона си в очилата за Cardboard</string>
+    <string name="place_your_viewer_into_viewer_format">Поставете телефона си в очилата за %s</string>
+    <string name="s1">Запазване на изображението</string>
+    <string name="s2">Да се разреши ли на рекламата да съхрани изображение в галерията със снимки?</string>
+    <string name="s3">Приемам</string>
+    <string name="s4">Отхвърлям</string>
+    <string name="s5">Създаване на събитие в календара</string>
+    <string name="s6">Да се разреши ли на рекламата да създаде събитие в календара?</string>
+    <string name="s7">Тестова реклама</string>
+    <string name="settings_button_content_description">настройки</string>
+    <string name="setup_button">Настройване</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="switch_viewer_action">Смяна</string>
+    <string name="switch_viewer_prompt">Други очила ли ползвате?</string>
+</resources>

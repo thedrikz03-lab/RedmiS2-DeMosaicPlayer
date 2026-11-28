@@ -1,0 +1,16 @@
+# Biner APK & Keystore
+*.apk
+*.jks
+*.keystore
+
+# Biner Native & Unity Data (> 10MB / non-teks)
+*.so
+*.dat
+*.assets
+*.resource
+*.resS
+*.dll
+*.exe
+
+# Folder tool sementara
+cpp2il_out/

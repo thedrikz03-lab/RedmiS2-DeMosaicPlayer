@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:installLocation="preferExternal" package="com.JavTechLab.JavPlayer" platformBuildVersionCode="102" platformBuildVersionName="1.02">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-feature android:glEsVersion="0x00020000"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch.distinct" android:required="false"/>
+    <application android:icon="@mipmap/app_icon" android:isGame="true" android:label="@string/app_name" android:theme="@style/VrActivityTheme">
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:hardwareAccelerated="false" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.unity3d.player.UnityPlayerActivity" android:screenOrientation="sensorLandscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true"/>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+                <data android:host="*" android:pathPattern="/.*" android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="rtmp"/>
+                <data android:scheme="rtmpe"/>
+                <data android:scheme="rtmps"/>
+                <data android:scheme="rtp"/>
+                <data android:scheme="rtsp"/>
+                <data android:scheme="mms"/>
+                <data android:scheme="mmsh"/>
+                <data android:scheme="icyx"/>
+                <data android:scheme="httplive"/>
+                <data android:scheme="udp"/>
+                <data android:scheme="vlc"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:scheme="ftp"/>
+                <data android:scheme="content"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="*/rmvb"/>
+                <data android:mimeType="*/avi"/>
+                <data android:mimeType="*/mkv"/>
+                <data android:mimeType="application/3gpp*"/>
+                <data android:mimeType="application/mp4"/>
+                <data android:mimeType="application/mpeg*"/>
+                <data android:mimeType="application/ogg"/>
+                <data android:mimeType="application/sdp"/>
+                <data android:mimeType="application/vnd.3gp*"/>
+                <data android:mimeType="application/vnd.apple.mpegurl"/>
+                <data android:mimeType="application/vnd.dvd*"/>
+                <data android:mimeType="application/vnd.dolby*"/>
+                <data android:mimeType="application/vnd.rn-realmedia*"/>
+                <data android:mimeType="application/x-iso9660-image"/>
+                <data android:mimeType="application/x-extension-mp4"/>
+                <data android:mimeType="application/x-flac"/>
+                <data android:mimeType="application/x-matroska"/>
+                <data android:mimeType="application/x-mpegURL"/>
+                <data android:mimeType="application/x-ogg"/>
+                <data android:mimeType="application/x-quicktimeplayer"/>
+                <data android:mimeType="application/x-shockwave-flash"/>
+                <data android:mimeType="application/xspf+xml"/>
+                <data android:mimeType="misc/ultravox"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme=""/>
+                <data android:scheme="file"/>
+                <data android:scheme="ftp"/>
+                <data android:scheme="content"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="*"/>
+                <data android:pathPattern=".*\\.3g2"/>
+                <data android:pathPattern=".*\\.3gp"/>
+                <data android:pathPattern=".*\\.3gp2"/>
+                <data android:pathPattern=".*\\.3gpp"/>
+                <data android:pathPattern=".*\\.amv"/>
+                <data android:pathPattern=".*\\.asf"/>
+                <data android:pathPattern=".*\\.avi"/>
+                <data android:pathPattern=".*\\.divx"/>
+                <data android:pathPattern=".*\\.drc"/>
+                <data android:pathPattern=".*\\.dv"/>
+                <data android:pathPattern=".*\\.f4v"/>
+                <data android:pathPattern=".*\\.flv"/>
+                <data android:pathPattern=".*\\.gvi"/>
+                <data android:pathPattern=".*\\.gxf"/>
+                <data android:pathPattern=".*\\.ismv"/>
+                <data android:pathPattern=".*\\.iso"/>
+                <data android:pathPattern=".*\\.m1v"/>
+                <data android:pathPattern=".*\\.m2v"/>
+                <data android:pathPattern=".*\\.m2t"/>
+                <data android:pathPattern=".*\\.m2ts"/>
+                <data android:pathPattern=".*\\.m3u8"/>
+                <data android:pathPattern=".*\\.mkv"/>
+                <data android:pathPattern=".*\\.mov"/>
+                <data android:pathPattern=".*\\.mp2"/>
+                <data android:pathPattern=".*\\.mp2v"/>
+                <data android:pathPattern=".*\\.mp4"/>
+                <data android:pathPattern=".*\\.mp4v"/>
+                <data android:pathPattern=".*\\.m4v"/>
+                <data android:pathPattern=".*\\.mpe"/>
+                <data android:pathPattern=".*\\.mpeg"/>
+                <data android:pathPattern=".*\\.mpeg1"/>
+                <data android:pathPattern=".*\\.mpeg2"/>
+                <data android:pathPattern=".*\\.mpeg4"/>
+                <data android:pathPattern=".*\\.mpg"/>
+                <data android:pathPattern=".*\\.mpv2"/>
+                <data android:pathPattern=".*\\.mts"/>
+                <data android:pathPattern=".*\\.mtv"/>
+                <data android:pathPattern=".*\\.mxf"/>
+                <data android:pathPattern=".*\\.mxg"/>
+                <data android:pathPattern=".*\\.nsv"/>
+                <data android:pathPattern=".*\\.nut"/>
+                <data android:pathPattern=".*\\.nuv"/>
+                <data android:pathPattern=".*\\.ogm"/>
+                <data android:pathPattern=".*\\.ogv"/>
+                <data android:pathPattern=".*\\.ogx"/>
+                <data android:pathPattern=".*\\.ps"/>
+                <data android:pathPattern=".*\\.rec"/>
+                <data android:pathPattern=".*\\.rm"/>
+                <data android:pathPattern=".*\\.rmvb"/>
+                <data android:pathPattern=".*\\.tod"/>
+                <data android:pathPattern=".*\\.ts"/>
+                <data android:pathPattern=".*\\.tts"/>
+                <data android:pathPattern=".*\\.vob"/>
+                <data android:pathPattern=".*\\.vro"/>
+                <data android:pathPattern=".*\\.webm"/>
+                <data android:pathPattern=".*\\.wm"/>
+                <data android:pathPattern=".*\\.wmv"/>
+                <data android:pathPattern=".*\\.wtv"/>
+                <data android:pathPattern=".*\\.xesc"/>
+                <data android:pathPattern=".*\\.3G2"/>
+                <data android:pathPattern=".*\\.3GP"/>
+                <data android:pathPattern=".*\\.3GP2"/>
+                <data android:pathPattern=".*\\.3GPP"/>
+                <data android:pathPattern=".*\\.AMV"/>
+                <data android:pathPattern=".*\\.ASF"/>
+                <data android:pathPattern=".*\\.AVI"/>
+                <data android:pathPattern=".*\\.DIVX"/>
+                <data android:pathPattern=".*\\.DRC"/>
+                <data android:pathPattern=".*\\.DV"/>
+                <data android:pathPattern=".*\\.F4V"/>
+                <data android:pathPattern=".*\\.FLV"/>
+                <data android:pathPattern=".*\\.GVI"/>
+                <data android:pathPattern=".*\\.GXF"/>
+                <data android:pathPattern=".*\\.ISMV"/>
+                <data android:pathPattern=".*\\.ISO"/>
+                <data android:pathPattern=".*\\.M1V"/>
+                <data android:pathPattern=".*\\.M2V"/>
+                <data android:pathPattern=".*\\.M2T"/>
+                <data android:pathPattern=".*\\.M2TS"/>
+                <data android:pathPattern=".*\\.M3U8"/>
+                <data android:pathPattern=".*\\.MKV"/>
+                <data android:pathPattern=".*\\.MOV"/>
+                <data android:pathPattern=".*\\.MP2"/>
+                <data android:pathPattern=".*\\.MP2V"/>
+                <data android:pathPattern=".*\\.MP4"/>
+                <data android:pathPattern=".*\\.MP4V"/>
+                <data android:pathPattern=".*\\.M4V"/>
+                <data android:pathPattern=".*\\.MPE"/>
+                <data android:pathPattern=".*\\.MPEG"/>
+                <data android:pathPattern=".*\\.MPEG1"/>
+                <data android:pathPattern=".*\\.MPEG2"/>
+                <data android:pathPattern=".*\\.MPEG4"/>
+                <data android:pathPattern=".*\\.MPG"/>
+                <data android:pathPattern=".*\\.MPV2"/>
+                <data android:pathPattern=".*\\.MTS"/>
+                <data android:pathPattern=".*\\.MTV"/>
+                <data android:pathPattern=".*\\.MXF"/>
+                <data android:pathPattern=".*\\.MXG"/>
+                <data android:pathPattern=".*\\.NSV"/>
+                <data android:pathPattern=".*\\.NUT"/>
+                <data android:pathPattern=".*\\.NUV"/>
+                <data android:pathPattern=".*\\.OGM"/>
+                <data android:pathPattern=".*\\.OGV"/>
+                <data android:pathPattern=".*\\.OGX"/>
+                <data android:pathPattern=".*\\.PS"/>
+                <data android:pathPattern=".*\\.REC"/>
+                <data android:pathPattern=".*\\.RM"/>
+                <data android:pathPattern=".*\\.RMVB"/>
+                <data android:pathPattern=".*\\.TOD"/>
+                <data android:pathPattern=".*\\.TS"/>
+                <data android:pathPattern=".*\\.TTS"/>
+                <data android:pathPattern=".*\\.VOB"/>
+                <data android:pathPattern=".*\\.VRO"/>
+                <data android:pathPattern=".*\\.WEBM"/>
+                <data android:pathPattern=".*\\.WM"/>
+                <data android:pathPattern=".*\\.WMV"/>
+                <data android:pathPattern=".*\\.WTV"/>
+                <data android:pathPattern=".*\\.XESC"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="unityplayer.SkipPermissionsDialog" android:value="true"/>
+        <meta-data android:name="unity.build-id" android:value="ddf89e01-27f2-4594-9b91-7db0da64815e"/>
+        <meta-data android:name="unity.splash-mode" android:value="0"/>
+        <meta-data android:name="unity.splash-enable" android:value="false"/>
+        <meta-data android:name="android.arch.lifecycle.VERSION" android:value="27.0.0-SNAPSHOT"/>
+        <meta-data android:name="android.support.VERSION" android:value="26.1.0"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.applovin.adview.AppLovinInterstitialActivity"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.applovin.adview.AppLovinConfirmationActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.applovin.sdk.AppLovinWebViewActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:theme="@android:style/Theme.Translucent"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="applovin.sdk.key" android:value="79Nb-pB2LD326ISgGxe2EEks8v2eddq7Sd4tACt-uNHx4asvq-y1gMP2hiORSsFKKclDB_IfHgzMTVZ7ipNH5V"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+</manifest>
